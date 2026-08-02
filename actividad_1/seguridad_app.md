@@ -42,7 +42,7 @@ El Frontend se comunica con cada uno de estos módulos para atender las solicitu
 
 Finalmente, la **Base de Datos** constituye la capa de persistencia del sistema. Los módulos del Backend acceden a ella para almacenar y recuperar la información necesaria, como los datos de usuarios, credenciales de acceso, citas médicas y registros relacionados con las notificaciones.
 
-![alt text](diagrama/diagrama.png)
+![alt text](Diagrama/arquitectura.png)
 
 ## 4. Principales riesgos de seguridad identificados
 
